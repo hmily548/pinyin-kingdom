@@ -1,0 +1,3651 @@
+{
+"一半": {
+"asr": "whisper",
+"file": "8879c1a86a.mp3",
+"text": "一半"
+},
+"一点": {
+"asr": "whisper",
+"file": "c2ea0924e3.mp3",
+"text": "一点"
+},
+"上学": {
+"asr": "whisper",
+"file": "8d29113292.mp3",
+"text": "上学"
+},
+"上网": {
+"asr": "whisper",
+"file": "16dee9d8b1.mp3",
+"text": "上网"
+},
+"丑小鸭": {
+"asr": "whisper",
+"file": "17088e2519.mp3",
+"text": "丑小鸭"
+},
+"专心": {
+"asr": "whisper",
+"file": "76a00c6438.mp3",
+"text": "专心"
+},
+"专门": {
+"asr": "whisper",
+"file": "765d0d672b.mp3",
+"text": "专门"
+},
+"世界": {
+"asr": "whisper",
+"file": "6c8cd27f45.mp3",
+"text": "世界"
+},
+"丝瓜": {
+"asr": "whisper",
+"file": "df8f53d9fd.mp3",
+"text": "丝瓜"
+},
+"中国": {
+"asr": "whisper",
+"file": "df02295d24.mp3",
+"text": "中国"
+},
+"中间": {
+"asr": "whisper",
+"file": "bf74883361.mp3",
+"text": "中间"
+},
+"丰收": {
+"asr": "whisper",
+"file": "b06065669c.mp3",
+"text": "丰收"
+},
+"主人": {
+"asr": "whisper",
+"file": "7e86b3612c.mp3",
+"text": "主人"
+},
+"乘法": {
+"asr": "qwen3",
+"file": "56df4b353b.mp3",
+"text": "乘法",
+"whisper": "惩罚"
+},
+"乘车": {
+"asr": "whisper",
+"file": "d4fa24d67f.mp3",
+"text": "乘车"
+},
+"书包": {
+"asr": "whisper",
+"file": "7fab1a9799.mp3",
+"text": "书包"
+},
+"书本": {
+"asr": "whisper",
+"file": "248f7686be.mp3",
+"text": "书本"
+},
+"书桌": {
+"asr": "whisper",
+"file": "fa1d4e4083.mp3",
+"text": "书桌"
+},
+"买菜": {
+"asr": "whisper",
+"file": "10493234e7.mp3",
+"text": "买菜"
+},
+"争先": {
+"asr": "whisper",
+"file": "c62374b779.mp3",
+"text": "争先"
+},
+"争吵": {
+"asr": "whisper",
+"file": "1eb11f5f9d.mp3",
+"text": "争吵"
+},
+"事情": {
+"asr": "whisper",
+"file": "3f2dba4d3e.mp3",
+"text": "事情"
+},
+"井水": {
+"asr": "whisper",
+"file": "015d696db0.mp3",
+"text": "井水"
+},
+"京剧": {
+"asr": "whisper",
+"file": "c84438bff2.mp3",
+"text": "京剧"
+},
+"亲人": {
+"asr": "whisper",
+"file": "6e63b1aec9.mp3",
+"text": "亲人"
+},
+"亲手": {
+"asr": "whisper",
+"file": "1e038b8bca.mp3",
+"text": "亲手"
+},
+"亲爱": {
+"asr": "whisper",
+"file": "cc7526bc02.mp3",
+"text": "亲爱"
+},
+"人们": {
+"asr": "whisper",
+"file": "802918d75b.mp3",
+"text": "人们"
+},
+"人口": {
+"asr": "whisper",
+"file": "91dcb041ca.mp3",
+"text": "人口"
+},
+"什么": {
+"asr": "whisper",
+"file": "029bbe0dcf.mp3",
+"text": "什么"
+},
+"今天": {
+"asr": "whisper",
+"file": "15c4347d86.mp3",
+"text": "今天"
+},
+"今年": {
+"asr": "whisper",
+"file": "880a4b44cc.mp3",
+"text": "今年"
+},
+"从前": {
+"asr": "whisper",
+"file": "24aec9ff35.mp3",
+"text": "从前"
+},
+"从来": {
+"asr": "whisper",
+"file": "bb199efcce.mp3",
+"text": "从来"
+},
+"仓库": {
+"asr": "whisper",
+"file": "1d9bf2f81a.mp3",
+"text": "仓库"
+},
+"仓鼠": {
+"asr": "whisper",
+"file": "bb31cb3330.mp3",
+"text": "仓鼠"
+},
+"企鹅": {
+"asr": "whisper",
+"file": "6d7f3c5e4d.mp3",
+"text": "起额"
+},
+"伞面": {
+"asr": "qwen3",
+"file": "80bede07dc.mp3",
+"text": "伞面",
+"whisper": "散面"
+},
+"传说": {
+"asr": "whisper",
+"file": "5ec14e56f0.mp3",
+"text": "传说"
+},
+"伤心": {
+"asr": "whisper",
+"file": "41d157021f.mp3",
+"text": "伤心"
+},
+"伸出": {
+"asr": "whisper",
+"file": "f3314fe52b.mp3",
+"text": "伸出"
+},
+"伸手": {
+"asr": "whisper",
+"file": "778dc3bc7a.mp3",
+"text": "伸手"
+},
+"住在": {
+"asr": "whisper",
+"file": "0e051727f7.mp3",
+"text": "住在"
+},
+"体操": {
+"asr": "whisper",
+"file": "f088188d76.mp3",
+"text": "体操"
+},
+"作业": {
+"asr": "whisper",
+"file": "2bc038b593.mp3",
+"text": "作业"
+},
+"使劲": {
+"asr": "whisper",
+"file": "39e606da3c.mp3",
+"text": "使劲"
+},
+"信封": {
+"asr": "whisper",
+"file": "3ada984a58.mp3",
+"text": "信封"
+},
+"做梦": {
+"asr": "whisper",
+"file": "1016686d0b.mp3",
+"text": "做梦"
+},
+"做饭": {
+"asr": "whisper",
+"file": "e507f9ef97.mp3",
+"text": "做饭"
+},
+"充满": {
+"asr": "whisper",
+"file": "5602ca5756.mp3",
+"text": "充满"
+},
+"先生": {
+"asr": "whisper",
+"file": "91bf3ae9da.mp3",
+"text": "先生"
+},
+"光亮": {
+"asr": "whisper",
+"file": "16698a00ba.mp3",
+"text": "光亮"
+},
+"兔子": {
+"asr": "whisper",
+"file": "6a3cc90be9.mp3",
+"text": "兔子"
+},
+"关门": {
+"asr": "whisper",
+"file": "a39d32cd40.mp3",
+"text": "关门"
+},
+"兴奋": {
+"asr": "whisper",
+"file": "7d6876f552.mp3",
+"text": "兴奋"
+},
+"写信": {
+"asr": "whisper",
+"file": "0fad6c6b92.mp3",
+"text": "写信"
+},
+"农民": {
+"asr": "whisper",
+"file": "0868281c93.mp3",
+"text": "農民"
+},
+"冰凉": {
+"asr": "whisper",
+"file": "5193c98b96.mp3",
+"text": "冰凉"
+},
+"冰块": {
+"asr": "whisper",
+"file": "57c2e5bd92.mp3",
+"text": "冰块"
+},
+"冰棍": {
+"asr": "whisper",
+"file": "bce87afd66.mp3",
+"text": "冰棍"
+},
+"冰棒": {
+"asr": "whisper",
+"file": "ddea7a4c08.mp3",
+"text": "冰棒"
+},
+"冰箱": {
+"asr": "whisper",
+"file": "a0ffc9cca9.mp3",
+"text": "冰箱"
+},
+"冰糕": {
+"asr": "whisper",
+"file": "9393a0a4e9.mp3",
+"text": "冰高"
+},
+"冲水": {
+"asr": "whisper",
+"file": "5a5fc3208b.mp3",
+"text": "冲水"
+},
+"冷水": {
+"asr": "whisper",
+"file": "7c6aee9cba.mp3",
+"text": "冷水"
+},
+"冷饮": {
+"asr": "whisper",
+"file": "55ccb6ecca.mp3",
+"text": "冷饮"
+},
+"准时": {
+"asr": "whisper",
+"file": "8673915c55.mp3",
+"text": "准时"
+},
+"凤凰": {
+"asr": "whisper",
+"file": "ad20ba0d28.mp3",
+"text": "凤凰"
+},
+"凳子": {
+"asr": "whisper",
+"file": "60ef45c41f.mp3",
+"text": "凳子"
+},
+"出发": {
+"asr": "whisper",
+"file": "4e3a814f60.mp3",
+"text": "出发"
+},
+"出门": {
+"asr": "whisper",
+"file": "f6d35d2d5f.mp3",
+"text": "出门"
+},
+"分享": {
+"asr": "whisper",
+"file": "89fb8899c3.mp3",
+"text": "分享"
+},
+"分开": {
+"asr": "whisper",
+"file": "b68ef9f0eb.mp3",
+"text": "分开"
+},
+"刚才": {
+"asr": "whisper",
+"file": "203045c0f7.mp3",
+"text": "刚才"
+},
+"初一": {
+"asr": "whisper",
+"file": "966631df67.mp3",
+"text": "初一"
+},
+"前进": {
+"asr": "whisper",
+"file": "f3590a27da.mp3",
+"text": "前进"
+},
+"前面": {
+"asr": "whisper",
+"file": "8f42a6670e.mp3",
+"text": "前面"
+},
+"剩下": {
+"asr": "whisper",
+"file": "db809c894d.mp3",
+"text": "圣下"
+},
+"剩饭": {
+"asr": "whisper",
+"file": "45a78e3ac9.mp3",
+"text": "剩饭"
+},
+"办法": {
+"asr": "whisper",
+"file": "15e30b49f0.mp3",
+"text": "办法"
+},
+"勺子": {
+"asr": "whisper",
+"file": "ba95c21ce3.mp3",
+"text": "勺子"
+},
+"北京": {
+"asr": "whisper",
+"file": "c93a53731e.mp3",
+"text": "北京"
+},
+"升旗": {
+"asr": "whisper",
+"file": "b540170c2a.mp3",
+"text": "升旗"
+},
+"升高": {
+"asr": "whisper",
+"file": "936d2afab5.mp3",
+"text": "升高"
+},
+"午餐": {
+"asr": "whisper",
+"file": "57df534d8a.mp3",
+"text": "午餐"
+},
+"午饭": {
+"asr": "whisper",
+"file": "9884bf93e9.mp3",
+"text": "午饭"
+},
+"单车": {
+"asr": "whisper",
+"file": "bc27a36507.mp3",
+"text": "单车"
+},
+"南方": {
+"asr": "whisper",
+"file": "faaa296cbd.mp3",
+"text": "南方"
+},
+"南边": {
+"asr": "whisper",
+"file": "d67dfda940.mp3",
+"text": "南边"
+},
+"印章": {
+"asr": "whisper",
+"file": "01b5001d35.mp3",
+"text": "印章"
+},
+"厂房": {
+"asr": "whisper",
+"file": "6c021514f5.mp3",
+"text": "厂房"
+},
+"厨师": {
+"asr": "whisper",
+"file": "fa4bd45573.mp3",
+"text": "厨师"
+},
+"厨房": {
+"asr": "whisper",
+"file": "044f226a46.mp3",
+"text": "厨房"
+},
+"参加": {
+"asr": "whisper",
+"file": "089d0d9b53.mp3",
+"text": "参加"
+},
+"叉子": {
+"asr": "whisper",
+"file": "f594c304a2.mp3",
+"text": "叉子"
+},
+"口袋": {
+"asr": "whisper",
+"file": "32d7ac2445.mp3",
+"text": "口袋"
+},
+"另外": {
+"asr": "whisper",
+"file": "f63302f817.mp3",
+"text": "另外"
+},
+"只有": {
+"asr": "whisper",
+"file": "fd1c203eda.mp3",
+"text": "只有"
+},
+"可以": {
+"asr": "whisper",
+"file": "79b7cab3e0.mp3",
+"text": "可以"
+},
+"吃惊": {
+"asr": "whisper",
+"file": "93ce04dfd1.mp3",
+"text": "吃惊"
+},
+"名字": {
+"asr": "whisper",
+"file": "b5797d7a57.mp3",
+"text": "名字"
+},
+"名片": {
+"asr": "whisper",
+"file": "24823a5557.mp3",
+"text": "名片"
+},
+"吵闹": {
+"asr": "whisper",
+"file": "b5d0ceaf8c.mp3",
+"text": "吵闹"
+},
+"吹气": {
+"asr": "qwen3",
+"file": "40a3c5cd37.mp3",
+"text": "吹气",
+"whisper": "碩碩碩"
+},
+"周末": {
+"asr": "whisper",
+"file": "a6a3de5f6e.mp3",
+"text": "周末"
+},
+"哨子": {
+"asr": "whisper",
+"file": "ca1f59db26.mp3",
+"text": "哨子"
+},
+"哼歌": {
+"asr": "qwen3",
+"file": "720c317682.mp3",
+"text": "哼歌",
+"whisper": "碑碑"
+},
+"唱歌": {
+"asr": "whisper",
+"file": "ec9576c724.mp3",
+"text": "唱歌"
+},
+"商店": {
+"asr": "whisper",
+"file": "f8a3197d2a.mp3",
+"text": "商店"
+},
+"商量": {
+"asr": "whisper",
+"file": "481a7e0667.mp3",
+"text": "商量"
+},
+"善良": {
+"asr": "whisper",
+"file": "85f95899de.mp3",
+"text": "善良"
+},
+"喊叫": {
+"asr": "whisper",
+"file": "97876867d0.mp3",
+"text": "喊叫"
+},
+"喘气": {
+"asr": "whisper",
+"file": "6805a7b6a1.mp3",
+"text": "喘气"
+},
+"喝汤": {
+"asr": "whisper",
+"file": "8be05258be.mp3",
+"text": "喝汤"
+},
+"喝粥": {
+"asr": "whisper",
+"file": "6122ac28f2.mp3",
+"text": "喝粥"
+},
+"喷壶": {
+"asr": "whisper",
+"file": "355546b9ef.mp3",
+"text": "喷壶"
+},
+"喷水": {
+"asr": "whisper",
+"file": "7574fe420d.mp3",
+"text": "喷水"
+},
+"喷泉": {
+"asr": "whisper",
+"file": "cde9d37cf0.mp3",
+"text": "喷泉"
+},
+"嗓子": {
+"asr": "whisper",
+"file": "db4b4eaf5d.mp3",
+"text": "嗓子"
+},
+"嗓门": {
+"asr": "whisper",
+"file": "9ff8f1862c.mp3",
+"text": "嗓门"
+},
+"嘴唇": {
+"asr": "both_fail",
+"file": "e9c229b026.mp3",
+"qwen": "唇齿",
+"text": "唇齿"
+},
+"四季": {
+"asr": "whisper",
+"file": "6df5394691.mp3",
+"text": "四季"
+},
+"回来": {
+"asr": "whisper",
+"file": "67e2b4a5b1.mp3",
+"text": "回来"
+},
+"圆桌": {
+"asr": "whisper",
+"file": "47b39c6234.mp3",
+"text": "圆桌"
+},
+"土坑": {
+"asr": "whisper",
+"file": "514ad25cfb.mp3",
+"text": "土坑"
+},
+"地方": {
+"asr": "qwen3",
+"file": "3e453b3cc2.mp3",
+"text": "地方",
+"whisper": "地法"
+},
+"地板": {
+"asr": "whisper",
+"file": "20823ebdca.mp3",
+"text": "地板"
+},
+"场地": {
+"asr": "whisper",
+"file": "8f8e1acced.mp3",
+"text": "场地"
+},
+"坐稳": {
+"asr": "qwen3",
+"file": "590314f9f6.mp3",
+"text": "坐稳",
+"whisper": "作文"
+},
+"城堡": {
+"asr": "whisper",
+"file": "2e74d469dd.mp3",
+"text": "城堡"
+},
+"城市": {
+"asr": "whisper",
+"file": "a1aa3ea483.mp3",
+"text": "城市"
+},
+"城门": {
+"asr": "whisper",
+"file": "18e1b888b7.mp3",
+"text": "城门"
+},
+"墙壁": {
+"asr": "whisper",
+"file": "4a46d11194.mp3",
+"text": "墙壁"
+},
+"增加": {
+"asr": "whisper",
+"file": "e15d7dfb83.mp3",
+"text": "增加"
+},
+"增多": {
+"asr": "whisper",
+"file": "80a8408e30.mp3",
+"text": "增多"
+},
+"增长": {
+"asr": "whisper",
+"file": "f889dc3885.mp3",
+"text": "增长"
+},
+"大人": {
+"asr": "whisper",
+"file": "fef3089809.mp3",
+"text": "大人"
+},
+"大树": {
+"asr": "whisper",
+"file": "7f6748501c.mp3",
+"text": "大树"
+},
+"大棚": {
+"asr": "whisper",
+"file": "8bf603706e.mp3",
+"text": "大棚"
+},
+"大象": {
+"asr": "whisper",
+"file": "3e0943294f.mp3",
+"text": "大象"
+},
+"大鹏": {
+"asr": "whisper",
+"file": "6af47434e8.mp3",
+"text": "大鹏"
+},
+"失去": {
+"asr": "whisper",
+"file": "d5c269e546.mp3",
+"text": "失去"
+},
+"头发": {
+"asr": "qwen3",
+"file": "4dcefd7580.mp3",
+"text": "头发",
+"whisper": "口法"
+},
+"奔向": {
+"asr": "whisper",
+"file": "e330082d86.mp3",
+"text": "奔向"
+},
+"奔跑": {
+"asr": "whisper",
+"file": "0549a97d43.mp3",
+"text": "奔跑"
+},
+"奶瓶": {
+"asr": "qwen3",
+"file": "afcb63156f.mp3",
+"text": "奶瓶",
+"whisper": "奈平"
+},
+"奶茶": {
+"asr": "whisper",
+"file": "1d495a3ac3.mp3",
+"text": "奶茶"
+},
+"好看": {
+"asr": "whisper",
+"file": "4edf396404.mp3",
+"text": "好看"
+},
+"姓名": {
+"asr": "whisper",
+"file": "6de2a4fc49.mp3",
+"text": "姓名"
+},
+"婶婶": {
+"asr": "qwen3",
+"file": "f41ded7a7a.mp3",
+"text": "婶婶",
+"whisper": "沈生"
+},
+"嫩芽": {
+"asr": "whisper",
+"file": "b0f90f5e3e.mp3",
+"text": "嫩牙"
+},
+"孔雀": {
+"asr": "whisper",
+"file": "bb522a5ed5.mp3",
+"text": "孔雀"
+},
+"存钱": {
+"asr": "whisper",
+"file": "29862d49cb.mp3",
+"text": "存钱"
+},
+"孙子": {
+"asr": "whisper",
+"file": "e4a201fa93.mp3",
+"text": "孙子"
+},
+"学习": {
+"asr": "whisper",
+"file": "cf682671d8.mp3",
+"text": "学习"
+},
+"学校": {
+"asr": "whisper",
+"file": "3c0aabb28c.mp3",
+"text": "学校"
+},
+"宁静": {
+"asr": "whisper",
+"file": "5293c624db.mp3",
+"text": "宁静"
+},
+"守门": {
+"asr": "whisper",
+"file": "7de1be7e13.mp3",
+"text": "守门"
+},
+"安全": {
+"asr": "whisper",
+"file": "27c52527af.mp3",
+"text": "安全"
+},
+"安静": {
+"asr": "whisper",
+"file": "41f0f83c92.mp3",
+"text": "安静"
+},
+"完成": {
+"asr": "whisper",
+"file": "86287589c8.mp3",
+"text": "完成"
+},
+"定好": {
+"asr": "whisper",
+"file": "6dd8ca03ba.mp3",
+"text": "定好"
+},
+"实在": {
+"asr": "whisper",
+"file": "9d4194ca8d.mp3",
+"text": "实在"
+},
+"室内": {
+"asr": "whisper",
+"file": "119a3ba95b.mp3",
+"text": "室内"
+},
+"宾馆": {
+"asr": "whisper",
+"file": "a05c8e29e3.mp3",
+"text": "宾馆"
+},
+"寒冷": {
+"asr": "whisper",
+"file": "5dae33a6e8.mp3",
+"text": "寒冷"
+},
+"封面": {
+"asr": "whisper",
+"file": "25bf2d50f5.mp3",
+"text": "封面"
+},
+"射门": {
+"asr": "whisper",
+"file": "a2cb27d260.mp3",
+"text": "射门"
+},
+"小嘴": {
+"asr": "qwen3",
+"file": "fafd0b32d0.mp3",
+"text": "小嘴",
+"whisper": "笑嘴"
+},
+"小心": {
+"asr": "whisper",
+"file": "16dd5c22d6.mp3",
+"text": "小心"
+},
+"小手": {
+"asr": "whisper",
+"file": "cc6282d27a.mp3",
+"text": "小手"
+},
+"小狼": {
+"asr": "whisper",
+"file": "aefc574a33.mp3",
+"text": "小狼"
+},
+"小猪": {
+"asr": "whisper",
+"file": "59866ed8e3.mp3",
+"text": "小猪"
+},
+"小羊": {
+"asr": "whisper",
+"file": "67269fbe98.mp3",
+"text": "小羊"
+},
+"小鹰": {
+"asr": "whisper",
+"file": "809b8587a1.mp3",
+"text": "小鹰"
+},
+"少年": {
+"asr": "whisper",
+"file": "3ba06884eb.mp3",
+"text": "少年"
+},
+"尝一尝": {
+"asr": "whisper",
+"file": "4ed6b86eaa.mp3",
+"text": "尝一尝"
+},
+"就是": {
+"asr": "whisper",
+"file": "3e6f18bfe8.mp3",
+"text": "就是"
+},
+"尺寸": {
+"asr": "whisper",
+"file": "b192718fa5.mp3",
+"text": "尺寸"
+},
+"层层": {
+"asr": "whisper",
+"file": "f42673a207.mp3",
+"text": "层层"
+},
+"层楼": {
+"asr": "whisper",
+"file": "83c2c9a666.mp3",
+"text": "层楼"
+},
+"展开": {
+"asr": "whisper",
+"file": "1f10b13183.mp3",
+"text": "展开"
+},
+"山坡": {
+"asr": "whisper",
+"file": "037ee75b58.mp3",
+"text": "山坡"
+},
+"山峰": {
+"asr": "whisper",
+"file": "09ee20d2fd.mp3",
+"text": "山峰"
+},
+"山洞": {
+"asr": "whisper",
+"file": "c98622e617.mp3",
+"text": "山洞"
+},
+"山羊": {
+"asr": "whisper",
+"file": "72ca11e953.mp3",
+"text": "山阳"
+},
+"山顶": {
+"asr": "whisper",
+"file": "46f7bd0c6e.mp3",
+"text": "山顶"
+},
+"岁数": {
+"asr": "both_fail",
+"file": "e36ebfa40a.mp3",
+"qwen": "说一说",
+"text": "说一说"
+},
+"岸边": {
+"asr": "whisper",
+"file": "ef3c983b1f.mp3",
+"text": "按边"
+},
+"左右": {
+"asr": "whisper",
+"file": "96733f2281.mp3",
+"text": "左右"
+},
+"左手": {
+"asr": "whisper",
+"file": "fc94c6447d.mp3",
+"text": "左手"
+},
+"差不多": {
+"asr": "whisper",
+"file": "192b4a9d6e.mp3",
+"text": "差不多"
+},
+"市场": {
+"asr": "whisper",
+"file": "b98b70d793.mp3",
+"text": "市场"
+},
+"帆船": {
+"asr": "whisper",
+"file": "c829bc6ec5.mp3",
+"text": "帆船"
+},
+"帮助": {
+"asr": "whisper",
+"file": "ee4551f62a.mp3",
+"text": "帮助"
+},
+"帮忙": {
+"asr": "whisper",
+"file": "9ecad59d21.mp3",
+"text": "帮忙"
+},
+"常常": {
+"asr": "whisper",
+"file": "6bf386617e.mp3",
+"text": "尝尝"
+},
+"帽子": {
+"asr": "qwen3",
+"file": "8784c5cde8.mp3",
+"text": "帽子",
+"whisper": "Mauze"
+},
+"干净": {
+"asr": "whisper",
+"file": "be1e5cab40.mp3",
+"text": "干净"
+},
+"干活": {
+"asr": "whisper",
+"file": "677f6fa27c.mp3",
+"text": "干活"
+},
+"平地": {
+"asr": "whisper",
+"file": "df2e5e3880.mp3",
+"text": "平地"
+},
+"平安": {
+"asr": "whisper",
+"file": "fa2ad34a75.mp3",
+"text": "平安"
+},
+"平常": {
+"asr": "whisper",
+"file": "5e6fc34cd5.mp3",
+"text": "平常"
+},
+"年糕": {
+"asr": "whisper",
+"file": "6674c07341.mp3",
+"text": "年糕"
+},
+"年龄": {
+"asr": "whisper",
+"file": "afe96a4e31.mp3",
+"text": "年龄"
+},
+"庆祝": {
+"asr": "whisper",
+"file": "6eb6001c7c.mp3",
+"text": "庆祝"
+},
+"床上": {
+"asr": "whisper",
+"file": "93bf593d68.mp3",
+"text": "床上"
+},
+"应该": {
+"asr": "whisper",
+"file": "a1098b7f29.mp3",
+"text": "应该"
+},
+"座位": {
+"asr": "whisper",
+"file": "590d8a3013.mp3",
+"text": "座位"
+},
+"开门": {
+"asr": "whisper",
+"file": "bc4fe12754.mp3",
+"text": "开门"
+},
+"张口": {
+"asr": "whisper",
+"file": "da107b40a2.mp3",
+"text": "张口"
+},
+"张嘴": {
+"asr": "whisper",
+"file": "0b4781717d.mp3",
+"text": "张嘴"
+},
+"张开": {
+"asr": "whisper",
+"file": "0f7f4cdf4e.mp3",
+"text": "张开"
+},
+"弯腰": {
+"asr": "whisper",
+"file": "a0ce23e85d.mp3",
+"text": "彎腰"
+},
+"当然": {
+"asr": "whisper",
+"file": "e8cd1cbbe0.mp3",
+"text": "当然"
+},
+"形状": {
+"asr": "whisper",
+"file": "fa1e133841.mp3",
+"text": "形状"
+},
+"彩旗": {
+"asr": "whisper",
+"file": "25b12ab39f.mp3",
+"text": "采棋"
+},
+"彩笔": {
+"asr": "whisper",
+"file": "69e6791d95.mp3",
+"text": "彩笔"
+},
+"彩纸": {
+"asr": "qwen3",
+"file": "1a91fdcab3.mp3",
+"text": "彩纸",
+"whisper": "材质"
+},
+"彩色": {
+"asr": "whisper",
+"file": "e995d70cc8.mp3",
+"text": "彩色"
+},
+"彩虹": {
+"asr": "whisper",
+"file": "910a638185.mp3",
+"text": "彩虹"
+},
+"影片": {
+"asr": "whisper",
+"file": "23f0d75bc9.mp3",
+"text": "影片"
+},
+"往前": {
+"asr": "whisper",
+"file": "c0e98d654f.mp3",
+"text": "往前"
+},
+"往外": {
+"asr": "whisper",
+"file": "cfb02b1a45.mp3",
+"text": "往外"
+},
+"很多": {
+"asr": "whisper",
+"file": "ff00ccb03f.mp3",
+"text": "很多"
+},
+"很好": {
+"asr": "whisper",
+"file": "fa9bcc10ca.mp3",
+"text": "很好"
+},
+"很近": {
+"asr": "whisper",
+"file": "224d92311a.mp3",
+"text": "很近"
+},
+"心情": {
+"asr": "whisper",
+"file": "f42805255b.mp3",
+"text": "心情"
+},
+"心里": {
+"asr": "whisper",
+"file": "7e44daafd9.mp3",
+"text": "心理"
+},
+"怎样": {
+"asr": "whisper",
+"file": "f09fb3dbb1.mp3",
+"text": "怎样"
+},
+"思考": {
+"asr": "both_fail",
+"file": "ff9a952d60.mp3",
+"qwen": "声阔",
+"text": "升阔"
+},
+"总是": {
+"asr": "whisper",
+"file": "18210a737a.mp3",
+"text": "总是"
+},
+"您好": {
+"asr": "whisper",
+"file": "0f599e7996.mp3",
+"text": "您好"
+},
+"您早": {
+"asr": "whisper",
+"file": "8c7414cd7a.mp3",
+"text": "您早"
+},
+"惊喜": {
+"asr": "whisper",
+"file": "68e8439b1f.mp3",
+"text": "惊喜"
+},
+"想家": {
+"asr": "whisper",
+"file": "ec98a36959.mp3",
+"text": "想家"
+},
+"感谢": {
+"asr": "whisper",
+"file": "00242c6630.mp3",
+"text": "感谢"
+},
+"慢走": {
+"asr": "whisper",
+"file": "79a072d7ce.mp3",
+"text": "慢走"
+},
+"懂事": {
+"asr": "whisper",
+"file": "5c9000f6e5.mp3",
+"text": "懂事"
+},
+"懒得": {
+"asr": "whisper",
+"file": "98ed52d725.mp3",
+"text": "懒得"
+},
+"成功": {
+"asr": "whisper",
+"file": "bddd4d090d.mp3",
+"text": "成功"
+},
+"成绩": {
+"asr": "whisper",
+"file": "59e72d3407.mp3",
+"text": "成绩"
+},
+"成长": {
+"asr": "whisper",
+"file": "bfd9f155a2.mp3",
+"text": "成长"
+},
+"我们": {
+"asr": "whisper",
+"file": "d032b9a154.mp3",
+"text": "我们"
+},
+"战士": {
+"asr": "whisper",
+"file": "da00849993.mp3",
+"text": "战事"
+},
+"房子": {
+"asr": "whisper",
+"file": "d32b6841c5.mp3",
+"text": "房子"
+},
+"房间": {
+"asr": "whisper",
+"file": "d60df4ffcf.mp3",
+"text": "房间"
+},
+"所以": {
+"asr": "whisper",
+"file": "f22ac9f5d8.mp3",
+"text": "所以"
+},
+"手套": {
+"asr": "whisper",
+"file": "274599e65e.mp3",
+"text": "手套"
+},
+"手指": {
+"asr": "whisper",
+"file": "68f541dc6f.mp3",
+"text": "手指"
+},
+"手掌": {
+"asr": "whisper",
+"file": "eeccb8c937.mp3",
+"text": "手掌"
+},
+"扎针": {
+"asr": "whisper",
+"file": "5e69dfbe70.mp3",
+"text": "扎针"
+},
+"打开": {
+"asr": "whisper",
+"file": "e8aedf4b76.mp3",
+"text": "打开"
+},
+"打针": {
+"asr": "whisper",
+"file": "a5d0022dec.mp3",
+"text": "打针"
+},
+"扔掉": {
+"asr": "whisper",
+"file": "5bb28197e5.mp3",
+"text": "扔掉"
+},
+"扫帚": {
+"asr": "both_fail",
+"file": "8e5ab45ac9.mp3",
+"qwen": "扫把",
+"text": "schauba"
+},
+"扫把": {
+"asr": "qwen3",
+"file": "c2956b9393.mp3",
+"text": "扫把",
+"whisper": "�������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������"
+},
+"找人": {
+"asr": "whisper",
+"file": "3ed30c4635.mp3",
+"text": "找人"
+},
+"抄写": {
+"asr": "whisper",
+"file": "934dbde6ab.mp3",
+"text": "抄写"
+},
+"折纸": {
+"asr": "whisper",
+"file": "e29c0c148e.mp3",
+"text": "折纸"
+},
+"抽屉": {
+"asr": "whisper",
+"file": "a884001e9c.mp3",
+"text": "抽屉"
+},
+"抽水": {
+"asr": "whisper",
+"file": "30fa9e0053.mp3",
+"text": "抽水"
+},
+"拆开": {
+"asr": "whisper",
+"file": "d4bf30ec74.mp3",
+"text": "拆开"
+},
+"招手": {
+"asr": "whisper",
+"file": "481aba0273.mp3",
+"text": "招手"
+},
+"拴住": {
+"asr": "whisper",
+"file": "1d108f975e.mp3",
+"text": "拴住"
+},
+"拼写": {
+"asr": "whisper",
+"file": "e0a3136d20.mp3",
+"text": "拼写"
+},
+"拼图": {
+"asr": "whisper",
+"file": "096325fcf7.mp3",
+"text": "拼图"
+},
+"拼音": {
+"asr": "whisper",
+"file": "52bb23d99d.mp3",
+"text": "拼音"
+},
+"按钮": {
+"asr": "qwen3",
+"file": "a300ccd484.mp3",
+"text": "按钮",
+"whisper": "�������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������"
+},
+"挡住": {
+"asr": "whisper",
+"file": "2fab2d779b.mp3",
+"text": "挡住"
+},
+"捉虫": {
+"asr": "whisper",
+"file": "70dd817e8e.mp3",
+"text": "捉虫"
+},
+"捉迷藏": {
+"asr": "whisper",
+"file": "b915ed74f9.mp3",
+"text": "捉迷藏"
+},
+"掌声": {
+"asr": "whisper",
+"file": "d90373e25b.mp3",
+"text": "掌声"
+},
+"插花": {
+"asr": "whisper",
+"file": "31390d3244.mp3",
+"text": "插花"
+},
+"搓手": {
+"asr": "whisper",
+"file": "3b1f643672.mp3",
+"text": "搓手"
+},
+"搬家": {
+"asr": "whisper",
+"file": "ba117a4051.mp3",
+"text": "搬家"
+},
+"摘下": {
+"asr": "whisper",
+"file": "1ce415c687.mp3",
+"text": "摘下"
+},
+"撑伞": {
+"asr": "whisper",
+"file": "033ad9d4a9.mp3",
+"text": "撑伞"
+},
+"撕开": {
+"asr": "whisper",
+"file": "59b1bfb844.mp3",
+"text": "撕开"
+},
+"操场": {
+"asr": "whisper",
+"file": "8daaed0797.mp3",
+"text": "操场"
+},
+"擦干": {
+"asr": "whisper",
+"file": "41249963ff.mp3",
+"text": "擦干"
+},
+"擦脸": {
+"asr": "qwen3",
+"file": "1ea533b9ed.mp3",
+"text": "擦脸",
+"whisper": "擦棉"
+},
+"收到": {
+"asr": "whisper",
+"file": "cf185cea5f.mp3",
+"text": "收到"
+},
+"收拾": {
+"asr": "whisper",
+"file": "62530cc999.mp3",
+"text": "收拾"
+},
+"放学": {
+"asr": "whisper",
+"file": "40ddf8ae8e.mp3",
+"text": "放学"
+},
+"放心": {
+"asr": "whisper",
+"file": "7dede17c30.mp3",
+"text": "放心"
+},
+"散步": {
+"asr": "whisper",
+"file": "fd67b4658f.mp3",
+"text": "散步"
+},
+"数字": {
+"asr": "whisper",
+"file": "8785c4cd66.mp3",
+"text": "数字"
+},
+"整理": {
+"asr": "whisper",
+"file": "156587bfee.mp3",
+"text": "整理"
+},
+"整齐": {
+"asr": "whisper",
+"file": "56f1a7893c.mp3",
+"text": "整齐"
+},
+"文具": {
+"asr": "whisper",
+"file": "d0279826e5.mp3",
+"text": "文具"
+},
+"文字": {
+"asr": "whisper",
+"file": "29aeb63483.mp3",
+"text": "文字"
+},
+"斑马": {
+"asr": "whisper",
+"file": "72af8917b4.mp3",
+"text": "斑马"
+},
+"新书": {
+"asr": "whisper",
+"file": "c7a5930ae2.mp3",
+"text": "新书"
+},
+"新年": {
+"asr": "whisper",
+"file": "7bcb6b505c.mp3",
+"text": "新年"
+},
+"新衣": {
+"asr": "qwen3",
+"file": "9d8d42aabd.mp3",
+"text": "新衣",
+"whisper": "心意"
+},
+"方向": {
+"asr": "whisper",
+"file": "fd998f1a1b.mp3",
+"text": "方向"
+},
+"旁边": {
+"asr": "whisper",
+"file": "84dd90d726.mp3",
+"text": "旁边"
+},
+"早操": {
+"asr": "whisper",
+"file": "596c5e902d.mp3",
+"text": "早操"
+},
+"早晨": {
+"asr": "whisper",
+"file": "7cdd55e90b.mp3",
+"text": "早晨"
+},
+"早起": {
+"asr": "whisper",
+"file": "0eb4176447.mp3",
+"text": "早起"
+},
+"早餐": {
+"asr": "whisper",
+"file": "f37598d446.mp3",
+"text": "早餐"
+},
+"早饭": {
+"asr": "whisper",
+"file": "ae0eb96de9.mp3",
+"text": "早饭"
+},
+"时候": {
+"asr": "whisper",
+"file": "fcaff7b12a.mp3",
+"text": "时候"
+},
+"时间": {
+"asr": "whisper",
+"file": "647c48f742.mp3",
+"text": "时间"
+},
+"明亮": {
+"asr": "whisper",
+"file": "6760d125f6.mp3",
+"text": "明亮"
+},
+"明天": {
+"asr": "whisper",
+"file": "1e5aeef2f5.mp3",
+"text": "明天"
+},
+"明月": {
+"asr": "whisper",
+"file": "083e9bbd2e.mp3",
+"text": "明月"
+},
+"明白": {
+"asr": "whisper",
+"file": "fd2db1312b.mp3",
+"text": "明白"
+},
+"星光": {
+"asr": "whisper",
+"file": "1e912d49dc.mp3",
+"text": "星光"
+},
+"星期": {
+"asr": "whisper",
+"file": "cfa1a7c5f4.mp3",
+"text": "星期"
+},
+"春天": {
+"asr": "whisper",
+"file": "ee9aa3e624.mp3",
+"text": "春天"
+},
+"春雨": {
+"asr": "whisper",
+"file": "718610142e.mp3",
+"text": "春雨"
+},
+"春风": {
+"asr": "whisper",
+"file": "fb4a2bedac.mp3",
+"text": "春风"
+},
+"昨天": {
+"asr": "whisper",
+"file": "62595b5426.mp3",
+"text": "昨天"
+},
+"昨晚": {
+"asr": "whisper",
+"file": "7fba022bf0.mp3",
+"text": "昨晚"
+},
+"晒太阳": {
+"asr": "whisper",
+"file": "ebe84413d1.mp3",
+"text": "晒太阳"
+},
+"晒干": {
+"asr": "whisper",
+"file": "27d9f21ddf.mp3",
+"text": "晒干"
+},
+"晚上": {
+"asr": "whisper",
+"file": "5d9dc6aad8.mp3",
+"text": "晚上"
+},
+"晚安": {
+"asr": "whisper",
+"file": "dc0c08f349.mp3",
+"text": "晚安"
+},
+"晚饭": {
+"asr": "whisper",
+"file": "2fc7d0e3e4.mp3",
+"text": "晚饭"
+},
+"景色": {
+"asr": "whisper",
+"file": "ee1f5b3b93.mp3",
+"text": "景色"
+},
+"晴天": {
+"asr": "whisper",
+"file": "1a3d366a0f.mp3",
+"text": "晴天"
+},
+"晴朗": {
+"asr": "whisper",
+"file": "25e24d0444.mp3",
+"text": "晴朗"
+},
+"暑假": {
+"asr": "whisper",
+"file": "070343a731.mp3",
+"text": "暑假"
+},
+"更加": {
+"asr": "whisper",
+"file": "bf4d26709e.mp3",
+"text": "更加"
+},
+"更好": {
+"asr": "whisper",
+"file": "9d47f8504e.mp3",
+"text": "更好"
+},
+"最好": {
+"asr": "whisper",
+"file": "f682d7f6ac.mp3",
+"text": "最好"
+},
+"月饼": {
+"asr": "whisper",
+"file": "d4522b2e44.mp3",
+"text": "月饼"
+},
+"朋友": {
+"asr": "whisper",
+"file": "68d8e465ac.mp3",
+"text": "朋友"
+},
+"朝向": {
+"asr": "whisper",
+"file": "0bcd0dc017.mp3",
+"text": "朝向"
+},
+"本子": {
+"asr": "both_fail",
+"file": "63bee54f55.mp3",
+"qwen": "板子",
+"text": "板子"
+},
+"本来": {
+"asr": "whisper",
+"file": "92570b4eeb.mp3",
+"text": "本来"
+},
+"本领": {
+"asr": "whisper",
+"file": "8b7b1640fe.mp3",
+"text": "本领"
+},
+"村子": {
+"asr": "whisper",
+"file": "93717f7090.mp3",
+"text": "村子"
+},
+"来到": {
+"asr": "whisper",
+"file": "f476ee2d70.mp3",
+"text": "来到"
+},
+"来回": {
+"asr": "whisper",
+"file": "87e5cc60c6.mp3",
+"text": "来回"
+},
+"板凳": {
+"asr": "whisper",
+"file": "da8650e94f.mp3",
+"text": "板凳"
+},
+"枕头": {
+"asr": "whisper",
+"file": "bfb64cf032.mp3",
+"text": "枕头"
+},
+"林子": {
+"asr": "whisper",
+"file": "58918fca6e.mp3",
+"text": "林子"
+},
+"果汁": {
+"asr": "whisper",
+"file": "8150aae054.mp3",
+"text": "果汁"
+},
+"枫叶": {
+"asr": "whisper",
+"file": "9c56a11c9a.mp3",
+"text": "枫叶"
+},
+"染色": {
+"asr": "whisper",
+"file": "996c3d4980.mp3",
+"text": "染色"
+},
+"柠檬": {
+"asr": "qwen3",
+"file": "158bf21bd7.mp3",
+"text": "柠檬",
+"whisper": "碾"
+},
+"查找": {
+"asr": "whisper",
+"file": "b5407afa70.mp3",
+"text": "查找"
+},
+"柴火": {
+"asr": "whisper",
+"file": "bfae2e2968.mp3",
+"text": "柴火"
+},
+"栏杆": {
+"asr": "whisper",
+"file": "c8924f643f.mp3",
+"text": "栏杆"
+},
+"树叶": {
+"asr": "whisper",
+"file": "3bc05ea6d1.mp3",
+"text": "树叶"
+},
+"树林": {
+"asr": "whisper",
+"file": "ca213b57bb.mp3",
+"text": "树林"
+},
+"树枝": {
+"asr": "whisper",
+"file": "245fc0ea1b.mp3",
+"text": "树枝"
+},
+"树根": {
+"asr": "whisper",
+"file": "e66b4cf23c.mp3",
+"text": "树根"
+},
+"样子": {
+"asr": "qwen3",
+"file": "21937545e5.mp3",
+"text": "样子",
+"whisper": "一样子"
+},
+"核桃": {
+"asr": "whisper",
+"file": "ae1c9cae3f.mp3",
+"text": "核桃"
+},
+"根本": {
+"asr": "whisper",
+"file": "d3c9511068.mp3",
+"text": "根本"
+},
+"桑树": {
+"asr": "whisper",
+"file": "1cf4b91c34.mp3",
+"text": "桑树"
+},
+"梦想": {
+"asr": "whisper",
+"file": "3da85cf2ad.mp3",
+"text": "梦想"
+},
+"梳头": {
+"asr": "whisper",
+"file": "08e0dd0163.mp3",
+"text": "书头"
+},
+"棒子": {
+"asr": "whisper",
+"file": "dc64206ff8.mp3",
+"text": "棒子"
+},
+"棕色": {
+"asr": "qwen3",
+"file": "2a021e2530.mp3",
+"text": "棕色",
+"whisper": "宗座"
+},
+"植物": {
+"asr": "whisper",
+"file": "f1443c401a.mp3",
+"text": "植物"
+},
+"横着": {
+"asr": "whisper",
+"file": "9eeb00103f.mp3",
+"text": "横着"
+},
+"横线": {
+"asr": "whisper",
+"file": "976dba3aad.mp3",
+"text": "横线"
+},
+"橙子": {
+"asr": "whisper",
+"file": "4bc15e3c5f.mp3",
+"text": "橙子"
+},
+"橡皮": {
+"asr": "whisper",
+"file": "41038d26ba.mp3",
+"text": "橡皮"
+},
+"欢乐": {
+"asr": "whisper",
+"file": "dd0d94cd04.mp3",
+"text": "欢乐"
+},
+"正在": {
+"asr": "whisper",
+"file": "14d0ec57c3.mp3",
+"text": "正在"
+},
+"正好": {
+"asr": "whisper",
+"file": "5b0d8d7b98.mp3",
+"text": "正好"
+},
+"正确": {
+"asr": "whisper",
+"file": "4cafd0859f.mp3",
+"text": "正确"
+},
+"正面": {
+"asr": "whisper",
+"file": "44aa3bf511.mp3",
+"text": "正面"
+},
+"毛巾": {
+"asr": "whisper",
+"file": "a1c43415b2.mp3",
+"text": "毛巾"
+},
+"气球": {
+"asr": "whisper",
+"file": "b72672837a.mp3",
+"text": "气球"
+},
+"水桶": {
+"asr": "whisper",
+"file": "dcdafa068a.mp3",
+"text": "水桶"
+},
+"水珠": {
+"asr": "whisper",
+"file": "7c400dd535.mp3",
+"text": "水珠"
+},
+"汁水": {
+"asr": "whisper",
+"file": "147df7f670.mp3",
+"text": "知水"
+},
+"汗水": {
+"asr": "whisper",
+"file": "596b67823b.mp3",
+"text": "汗水"
+},
+"池塘": {
+"asr": "whisper",
+"file": "b28d012644.mp3",
+"text": "池塘"
+},
+"池子": {
+"asr": "whisper",
+"file": "7fbf9b3496.mp3",
+"text": "池子"
+},
+"汤圆": {
+"asr": "whisper",
+"file": "08df0eb1de.mp3",
+"text": "汤圆"
+},
+"沉重": {
+"asr": "whisper",
+"file": "bf45612a28.mp3",
+"text": "沉重"
+},
+"沙包": {
+"asr": "whisper",
+"file": "778e81efef.mp3",
+"text": "沙包"
+},
+"沙发": {
+"asr": "whisper",
+"file": "960997096f.mp3",
+"text": "沙发"
+},
+"沙子": {
+"asr": "whisper",
+"file": "da2a75a2f0.mp3",
+"text": "沙子"
+},
+"沙滩": {
+"asr": "whisper",
+"file": "11c60b12ff.mp3",
+"text": "沙滩"
+},
+"沙漏": {
+"asr": "whisper",
+"file": "23e8b08462.mp3",
+"text": "沙漏"
+},
+"沙漠": {
+"asr": "whisper",
+"file": "70e7987ea4.mp3",
+"text": "沙漠"
+},
+"没有": {
+"asr": "whisper",
+"file": "6c325ed2f7.mp3",
+"text": "没有"
+},
+"河水": {
+"asr": "whisper",
+"file": "9f5c43fcaf.mp3",
+"text": "河水"
+},
+"油条": {
+"asr": "whisper",
+"file": "7e7cdad6a2.mp3",
+"text": "油条"
+},
+"注意": {
+"asr": "whisper",
+"file": "6f908dea5c.mp3",
+"text": "注意"
+},
+"洒水": {
+"asr": "qwen3",
+"file": "810c166bc6.mp3",
+"text": "洒水",
+"whisper": "傻水"
+},
+"洗澡": {
+"asr": "whisper",
+"file": "f428f8ffa9.mp3",
+"text": "洗澡"
+},
+"洗脸盆": {
+"asr": "whisper",
+"file": "9021b4770a.mp3",
+"text": "洗脸盆"
+},
+"浪花": {
+"asr": "whisper",
+"file": "463fac4f72.mp3",
+"text": "浪花"
+},
+"海豚": {
+"asr": "whisper",
+"file": "ee2a6d9db0.mp3",
+"text": "海豚"
+},
+"淋雨": {
+"asr": "whisper",
+"file": "0ed246fe4c.mp3",
+"text": "淋雨"
+},
+"深夜": {
+"asr": "whisper",
+"file": "0832f7dead.mp3",
+"text": "深夜"
+},
+"深浅": {
+"asr": "whisper",
+"file": "35a2fbaa78.mp3",
+"text": "深浅"
+},
+"深海": {
+"asr": "whisper",
+"file": "27f07b9a7c.mp3",
+"text": "深海"
+},
+"深色": {
+"asr": "whisper",
+"file": "f726bf2b51.mp3",
+"text": "深色"
+},
+"清楚": {
+"asr": "whisper",
+"file": "6dcad228ac.mp3",
+"text": "清楚"
+},
+"港口": {
+"asr": "whisper",
+"file": "3fbe994f98.mp3",
+"text": "港口"
+},
+"湖水": {
+"asr": "whisper",
+"file": "ba30944b5d.mp3",
+"text": "湖水"
+},
+"湿了": {
+"asr": "whisper",
+"file": "398100348f.mp3",
+"text": "湿了"
+},
+"滑冰": {
+"asr": "whisper",
+"file": "7b1d91d841.mp3",
+"text": "滑冰"
+},
+"滑梯": {
+"asr": "whisper",
+"file": "4bf30c63ff.mp3",
+"text": "滑梯"
+},
+"满了": {
+"asr": "qwen3",
+"file": "bbfe75c3f2.mp3",
+"text": "满了",
+"whisper": "碗"
+},
+"满意": {
+"asr": "whisper",
+"file": "ebc0f87707.mp3",
+"text": "满意"
+},
+"潮湿": {
+"asr": "whisper",
+"file": "adf04b873f.mp3",
+"text": "潮湿"
+},
+"火山": {
+"asr": "whisper",
+"file": "4d1260e4b5.mp3",
+"text": "火山"
+},
+"火车": {
+"asr": "whisper",
+"file": "d9595f56c9.mp3",
+"text": "火车"
+},
+"灯笼": {
+"asr": "whisper",
+"file": "ebf90bb8c8.mp3",
+"text": "登笼"
+},
+"灵活": {
+"asr": "whisper",
+"file": "c6a80e690c.mp3",
+"text": "灵活"
+},
+"灿烂": {
+"asr": "whisper",
+"file": "40b2efb29e.mp3",
+"text": "灿烂"
+},
+"炒菜": {
+"asr": "whisper",
+"file": "e1dafaf973.mp3",
+"text": "炒菜"
+},
+"烂了": {
+"asr": "qwen3",
+"file": "c40cc9d40a.mp3",
+"text": "烂了",
+"whisper": "�������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������"
+},
+"烦恼": {
+"asr": "whisper",
+"file": "d6999d47e6.mp3",
+"text": "烦恼"
+},
+"烧水": {
+"asr": "whisper",
+"file": "dc23867b60.mp3",
+"text": "烧水"
+},
+"烫手": {
+"asr": "whisper",
+"file": "00226eab3a.mp3",
+"text": "烫手"
+},
+"然后": {
+"asr": "whisper",
+"file": "0d78e5d27a.mp3",
+"text": "然后"
+},
+"煎饼": {
+"asr": "whisper",
+"file": "7d43523560.mp3",
+"text": "煎饼"
+},
+"照片": {
+"asr": "whisper",
+"file": "f9f50f1e0b.mp3",
+"text": "照片"
+},
+"照相": {
+"asr": "whisper",
+"file": "24936ac220.mp3",
+"text": "照相"
+},
+"煮饭": {
+"asr": "whisper",
+"file": "76b1e0b516.mp3",
+"text": "煮饭"
+},
+"熟悉": {
+"asr": "whisper",
+"file": "b87a1dbd52.mp3",
+"text": "熟悉"
+},
+"燃烧": {
+"asr": "whisper",
+"file": "b8a0a38c15.mp3",
+"text": "燃燒"
+},
+"爬山": {
+"asr": "whisper",
+"file": "affbd5cc12.mp3",
+"text": "爬山"
+},
+"牛角": {
+"asr": "whisper",
+"file": "f0c3c67ffc.mp3",
+"text": "牛角"
+},
+"狐狸": {
+"asr": "whisper",
+"file": "46e8a091c0.mp3",
+"text": "狐狸"
+},
+"狼狗": {
+"asr": "whisper",
+"file": "6e5865da56.mp3",
+"text": "狼狗"
+},
+"猛虎": {
+"asr": "whisper",
+"file": "89e47c7d84.mp3",
+"text": "猛虎"
+},
+"猜一猜": {
+"asr": "whisper",
+"file": "29b958c527.mp3",
+"text": "猜一猜"
+},
+"猜谜": {
+"asr": "whisper",
+"file": "9446a31424.mp3",
+"text": "猜谜"
+},
+"猪肉": {
+"asr": "whisper",
+"file": "eee7b0ebd2.mp3",
+"text": "猪肉"
+},
+"猴子": {
+"asr": "whisper",
+"file": "de18531030.mp3",
+"text": "猴子"
+},
+"玉米": {
+"asr": "whisper",
+"file": "6681253e4d.mp3",
+"text": "玉米"
+},
+"王子": {
+"asr": "whisper",
+"file": "1cdee88c30.mp3",
+"text": "王子"
+},
+"玩具": {
+"asr": "whisper",
+"file": "9cd0a4a46e.mp3",
+"text": "玩具"
+},
+"现在": {
+"asr": "whisper",
+"file": "56d45de4fb.mp3",
+"text": "现在"
+},
+"珍惜": {
+"asr": "whisper",
+"file": "1f4cf73341.mp3",
+"text": "珍惜"
+},
+"珍珠": {
+"asr": "whisper",
+"file": "426f5f351d.mp3",
+"text": "珍珠"
+},
+"珠子": {
+"asr": "whisper",
+"file": "5a619d4103.mp3",
+"text": "珠子"
+},
+"琴声": {
+"asr": "whisper",
+"file": "fa04b160c8.mp3",
+"text": "琴声"
+},
+"生日": {
+"asr": "whisper",
+"file": "2d7c8e28ea.mp3",
+"text": "生日"
+},
+"生气": {
+"asr": "whisper",
+"file": "38004a8472.mp3",
+"text": "生气"
+},
+"生活": {
+"asr": "whisper",
+"file": "c240d9be6d.mp3",
+"text": "生活"
+},
+"生病": {
+"asr": "whisper",
+"file": "73d293805e.mp3",
+"text": "生病"
+},
+"田字": {
+"asr": "whisper",
+"file": "4a6c5e65d4.mp3",
+"text": "甜字"
+},
+"电扇": {
+"asr": "whisper",
+"file": "7f9ff4f975.mp3",
+"text": "电扇"
+},
+"番茄": {
+"asr": "whisper",
+"file": "0faa031f59.mp3",
+"text": "番茄"
+},
+"病人": {
+"asr": "whisper",
+"file": "bbf1a5ad0e.mp3",
+"text": "病人"
+},
+"瘦了": {
+"asr": "qwen3",
+"file": "f07362f106.mp3",
+"text": "瘦了",
+"whisper": "收了"
+},
+"皮鞋": {
+"asr": "whisper",
+"file": "409ecb41e3.mp3",
+"text": "皮鞋"
+},
+"盆子": {
+"asr": "whisper",
+"file": "17ea8ba464.mp3",
+"text": "盆子"
+},
+"直线": {
+"asr": "whisper",
+"file": "243803e15f.mp3",
+"text": "直线"
+},
+"省力": {
+"asr": "whisper",
+"file": "ccba60fd6f.mp3",
+"text": "省力"
+},
+"省钱": {
+"asr": "whisper",
+"file": "eaa331ec13.mp3",
+"text": "省钱"
+},
+"看书": {
+"asr": "whisper",
+"file": "1d168dabef.mp3",
+"text": "看书"
+},
+"看见": {
+"asr": "whisper",
+"file": "b7f4623086.mp3",
+"text": "看见"
+},
+"真好": {
+"asr": "whisper",
+"file": "ca9b571687.mp3",
+"text": "真好"
+},
+"真心": {
+"asr": "whisper",
+"file": "f248c18132.mp3",
+"text": "真心"
+},
+"真正": {
+"asr": "whisper",
+"file": "b370236185.mp3",
+"text": "真正"
+},
+"真的": {
+"asr": "whisper",
+"file": "d84ae142c1.mp3",
+"text": "真的"
+},
+"着急": {
+"asr": "whisper",
+"file": "a5367a48b9.mp3",
+"text": "着急"
+},
+"睡衣": {
+"asr": "whisper",
+"file": "b8e03775d6.mp3",
+"text": "睡衣"
+},
+"石头": {
+"asr": "whisper",
+"file": "2e8ae9de13.mp3",
+"text": "石头"
+},
+"砖块": {
+"asr": "whisper",
+"file": "852cfb62a7.mp3",
+"text": "砖块"
+},
+"砖头": {
+"asr": "both_fail",
+"file": "3ca6855f53.mp3",
+"qwen": "钻套",
+"text": "钻头"
+},
+"砸开": {
+"asr": "whisper",
+"file": "0ab774f1d3.mp3",
+"text": "砸开"
+},
+"硬币": {
+"asr": "whisper",
+"file": "3b9dc598b3.mp3",
+"text": "硬币"
+},
+"碎片": {
+"asr": "whisper",
+"file": "90d7ffeb9b.mp3",
+"text": "碎片"
+},
+"碰到": {
+"asr": "whisper",
+"file": "6f1b061e89.mp3",
+"text": "碰到"
+},
+"碰撞": {
+"asr": "whisper",
+"file": "be9ba49f7e.mp3",
+"text": "碰撞"
+},
+"碰碰车": {
+"asr": "whisper",
+"file": "49d8f779bb.mp3",
+"text": "碰碰车"
+},
+"礼物": {
+"asr": "whisper",
+"file": "e92b18bd1b.mp3",
+"text": "礼物"
+},
+"祝你": {
+"asr": "whisper",
+"file": "3e57bd0502.mp3",
+"text": "祝你"
+},
+"神仙": {
+"asr": "whisper",
+"file": "950015dc7e.mp3",
+"text": "神仙"
+},
+"神奇": {
+"asr": "whisper",
+"file": "2e30613f6d.mp3",
+"text": "神奇"
+},
+"秋千": {
+"asr": "whisper",
+"file": "3d7a6f0076.mp3",
+"text": "秋千"
+},
+"种子": {
+"asr": "whisper",
+"file": "8a380d85b7.mp3",
+"text": "种子"
+},
+"种树": {
+"asr": "whisper",
+"file": "27195fb563.mp3",
+"text": "种树"
+},
+"种花": {
+"asr": "whisper",
+"file": "28ec4a795d.mp3",
+"text": "种花"
+},
+"种菜": {
+"asr": "whisper",
+"file": "0324f9339f.mp3",
+"text": "种菜"
+},
+"称赞": {
+"asr": "whisper",
+"file": "a687aa9093.mp3",
+"text": "称赞"
+},
+"穿过": {
+"asr": "whisper",
+"file": "14b612e8ad.mp3",
+"text": "穿过"
+},
+"穿鞋": {
+"asr": "whisper",
+"file": "e45f4a4ade.mp3",
+"text": "穿鞋"
+},
+"窗口": {
+"asr": "whisper",
+"file": "b6d8acb356.mp3",
+"text": "窗口"
+},
+"站好": {
+"asr": "whisper",
+"file": "40f60fea53.mp3",
+"text": "站好"
+},
+"章鱼": {
+"asr": "both_fail",
+"file": "6ade0af680.mp3",
+"qwen": "张宇",
+"text": "章语"
+},
+"竹叶": {
+"asr": "whisper",
+"file": "dc8fccc5ae.mp3",
+"text": "竹叶"
+},
+"竹笋": {
+"asr": "whisper",
+"file": "e115781d65.mp3",
+"text": "竹笋"
+},
+"竹篮": {
+"asr": "whisper",
+"file": "52e9a707dc.mp3",
+"text": "竹篮"
+},
+"笋干": {
+"asr": "whisper",
+"file": "397d3796c6.mp3",
+"text": "笋干"
+},
+"等一等": {
+"asr": "whisper",
+"file": "2e639be27b.mp3",
+"text": "等一等"
+},
+"等待": {
+"asr": "whisper",
+"file": "134bcb9427.mp3",
+"text": "等待"
+},
+"筛子": {
+"asr": "whisper",
+"file": "a46f23026c.mp3",
+"text": "筛子"
+},
+"算数": {
+"asr": "whisper",
+"file": "1d37fec921.mp3",
+"text": "算数"
+},
+"篮球": {
+"asr": "whisper",
+"file": "6189c3175f.mp3",
+"text": "篮球"
+},
+"米饭": {
+"asr": "whisper",
+"file": "67e3df53a9.mp3",
+"text": "米饭"
+},
+"粉色": {
+"asr": "whisper",
+"file": "8d11a6908f.mp3",
+"text": "粉色"
+},
+"粗心": {
+"asr": "whisper",
+"file": "47e97aea76.mp3",
+"text": "粗心"
+},
+"粗细": {
+"asr": "whisper",
+"file": "0841dab52a.mp3",
+"text": "粗细"
+},
+"粽子": {
+"asr": "whisper",
+"file": "ec46718ea6.mp3",
+"text": "粽子"
+},
+"精神": {
+"asr": "whisper",
+"file": "3c09d1472d.mp3",
+"text": "精神"
+},
+"糖果": {
+"asr": "whisper",
+"file": "580458b1fd.mp3",
+"text": "糖果"
+},
+"紧张": {
+"asr": "whisper",
+"file": "676ce1a0af.mp3",
+"text": "紧张"
+},
+"紫菜": {
+"asr": "whisper",
+"file": "f8cdcfdded.mp3",
+"text": "紫菜"
+},
+"紫薯": {
+"asr": "whisper",
+"file": "29f134c00e.mp3",
+"text": "紫鼠"
+},
+"红枣": {
+"asr": "whisper",
+"file": "5be001f05e.mp3",
+"text": "红枣"
+},
+"红色": {
+"asr": "whisper",
+"file": "49d6ff25b8.mp3",
+"text": "红色"
+},
+"纱布": {
+"asr": "whisper",
+"file": "cecb1e6a7e.mp3",
+"text": "纱布"
+},
+"纸巾": {
+"asr": "whisper",
+"file": "aa42540aa0.mp3",
+"text": "纸巾"
+},
+"纸箱": {
+"asr": "whisper",
+"file": "f69cda5c30.mp3",
+"text": "纸箱"
+},
+"纸船": {
+"asr": "whisper",
+"file": "15268d6768.mp3",
+"text": "只传"
+},
+"线条": {
+"asr": "whisper",
+"file": "7cd36abd5b.mp3",
+"text": "线条"
+},
+"练习本": {
+"asr": "whisper",
+"file": "93ffa09f8d.mp3",
+"text": "练习本"
+},
+"组长": {
+"asr": "whisper",
+"file": "5a875f7792.mp3",
+"text": "组长"
+},
+"终点": {
+"asr": "whisper",
+"file": "fcaa742660.mp3",
+"text": "终点"
+},
+"经常": {
+"asr": "whisper",
+"file": "aa6a2bfa94.mp3",
+"text": "经常"
+},
+"经过": {
+"asr": "whisper",
+"file": "1a8c61ed00.mp3",
+"text": "经过"
+},
+"绑住": {
+"asr": "whisper",
+"file": "8aa25d12a6.mp3",
+"text": "绑住"
+},
+"绘本": {
+"asr": "whisper",
+"file": "fd0ac75cef.mp3",
+"text": "绘本"
+},
+"绳子": {
+"asr": "whisper",
+"file": "dfc8bccd13.mp3",
+"text": "绳子"
+},
+"绿茶": {
+"asr": "whisper",
+"file": "4832a37ebf.mp3",
+"text": "绿茶"
+},
+"缝衣服": {
+"asr": "whisper",
+"file": "10f8b9a695.mp3",
+"text": "缝衣服"
+},
+"缝补": {
+"asr": "whisper",
+"file": "eba1a7130b.mp3",
+"text": "逢捕"
+},
+"缠住": {
+"asr": "whisper",
+"file": "1c02e34f11.mp3",
+"text": "缠住"
+},
+"缩小": {
+"asr": "whisper",
+"file": "bcc3827b4b.mp3",
+"text": "缩小"
+},
+"羊毛": {
+"asr": "whisper",
+"file": "19ebab849b.mp3",
+"text": "羊毛"
+},
+"羊肉": {
+"asr": "whisper",
+"file": "f6df722857.mp3",
+"text": "羊肉"
+},
+"翅膀": {
+"asr": "whisper",
+"file": "0cda1a3c39.mp3",
+"text": "翅膀"
+},
+"翠绿": {
+"asr": "whisper",
+"file": "2b0053b7c3.mp3",
+"text": "翠绿"
+},
+"翻开": {
+"asr": "whisper",
+"file": "6e6e6f6bc6.mp3",
+"text": "翻开"
+},
+"老人": {
+"asr": "whisper",
+"file": "2883c1fb5b.mp3",
+"text": "老人"
+},
+"老虎": {
+"asr": "whisper",
+"file": "843c163e8d.mp3",
+"text": "老虎"
+},
+"耕地": {
+"asr": "qwen3",
+"file": "f3f36f1116.mp3",
+"text": "耕地",
+"whisper": "更地"
+},
+"聪明": {
+"asr": "whisper",
+"file": "8254b3f1fd.mp3",
+"text": "聪明"
+},
+"肠子": {
+"asr": "whisper",
+"file": "5d8b318752.mp3",
+"text": "肠子"
+},
+"肥皂": {
+"asr": "whisper",
+"file": "244b79771f.mp3",
+"text": "肥皂"
+},
+"肩膀": {
+"asr": "whisper",
+"file": "bf860a25d4.mp3",
+"text": "肩膀"
+},
+"胆小": {
+"asr": "whisper",
+"file": "1c739ac530.mp3",
+"text": "胆小"
+},
+"胖子": {
+"asr": "whisper",
+"file": "d8e0bc7663.mp3",
+"text": "胖子"
+},
+"胜利": {
+"asr": "whisper",
+"file": "d2a7d2dd64.mp3",
+"text": "胜利"
+},
+"能够": {
+"asr": "whisper",
+"file": "7aee34b644.mp3",
+"text": "能够"
+},
+"能干": {
+"asr": "whisper",
+"file": "e4016c5aee.mp3",
+"text": "能干"
+},
+"脆皮": {
+"asr": "whisper",
+"file": "17ffdd8d03.mp3",
+"text": "脆皮"
+},
+"脏东西": {
+"asr": "whisper",
+"file": "4f79cc3d62.mp3",
+"text": "脏东西"
+},
+"脸盆": {
+"asr": "qwen3",
+"file": "a51dc86bf8.mp3",
+"text": "脸盆",
+"whisper": "裂盆"
+},
+"自从": {
+"asr": "whisper",
+"file": "fcb0ed1db3.mp3",
+"text": "自从"
+},
+"臭虫": {
+"asr": "whisper",
+"file": "3c044efb4b.mp3",
+"text": "臭虫"
+},
+"舌头": {
+"asr": "whisper",
+"file": "57e577f5f6.mp3",
+"text": "舌头"
+},
+"舍不得": {
+"asr": "whisper",
+"file": "1e391d620e.mp3",
+"text": "舍不得"
+},
+"舒服": {
+"asr": "whisper",
+"file": "6ea42f0fb4.mp3",
+"text": "舒服"
+},
+"船头": {
+"asr": "whisper",
+"file": "a50ade5160.mp3",
+"text": "船头"
+},
+"船长": {
+"asr": "whisper",
+"file": "4467a33373.mp3",
+"text": "船长"
+},
+"色彩": {
+"asr": "whisper",
+"file": "5def062929.mp3",
+"text": "色彩"
+},
+"芝麻": {
+"asr": "whisper",
+"file": "5ad7553b31.mp3",
+"text": "芝麻"
+},
+"花伞": {
+"asr": "whisper",
+"file": "adff6b5285.mp3",
+"text": "花伞"
+},
+"花瓣": {
+"asr": "whisper",
+"file": "f9c97a0d40.mp3",
+"text": "花瓣"
+},
+"花瓶": {
+"asr": "whisper",
+"file": "b50d635a37.mp3",
+"text": "花瓶"
+},
+"花盆": {
+"asr": "whisper",
+"file": "37570f6c48.mp3",
+"text": "花盆"
+},
+"花篮": {
+"asr": "whisper",
+"file": "63e1e20766.mp3",
+"text": "花兰"
+},
+"苍蝇": {
+"asr": "whisper",
+"file": "b2e8bf160b.mp3",
+"text": "苍蝇"
+},
+"英语": {
+"asr": "whisper",
+"file": "fedb0aaa87.mp3",
+"text": "英语"
+},
+"英雄": {
+"asr": "whisper",
+"file": "543ece8563.mp3",
+"text": "英雄"
+},
+"苹果": {
+"asr": "whisper",
+"file": "2668591243.mp3",
+"text": "苹果"
+},
+"茶叶": {
+"asr": "whisper",
+"file": "387095b618.mp3",
+"text": "茶叶"
+},
+"草坪": {
+"asr": "whisper",
+"file": "132ba5c1f2.mp3",
+"text": "草坪"
+},
+"草帽": {
+"asr": "whisper",
+"file": "67f11a0e35.mp3",
+"text": "草帽"
+},
+"草莓": {
+"asr": "whisper",
+"file": "d5dcf4dd0c.mp3",
+"text": "草莓"
+},
+"菜刀": {
+"asr": "whisper",
+"file": "fd46542d86.mp3",
+"text": "菜刀"
+},
+"菜叶": {
+"asr": "whisper",
+"file": "befaed5b06.mp3",
+"text": "菜叶"
+},
+"菜园": {
+"asr": "whisper",
+"file": "9fb5056c0b.mp3",
+"text": "菜圆"
+},
+"营地": {
+"asr": "whisper",
+"file": "498bc49b53.mp3",
+"text": "营地"
+},
+"葡萄": {
+"asr": "whisper",
+"file": "8fc6af63f9.mp3",
+"text": "葡萄"
+},
+"葱花": {
+"asr": "whisper",
+"file": "b1df750c3d.mp3",
+"text": "葱花"
+},
+"蒜头": {
+"asr": "whisper",
+"file": "ad2d8b30fb.mp3",
+"text": "蒜头"
+},
+"蒸笼": {
+"asr": "whisper",
+"file": "ff86266eb9.mp3",
+"text": "蒸笼"
+},
+"蒸蛋": {
+"asr": "whisper",
+"file": "cbc9bf6ef3.mp3",
+"text": "蒸蛋"
+},
+"蔬果": {
+"asr": "whisper",
+"file": "56f0c4eb4f.mp3",
+"text": "蔬果"
+},
+"蔬菜": {
+"asr": "whisper",
+"file": "3eff358f0c.mp3",
+"text": "蔬菜"
+},
+"藏起来": {
+"asr": "whisper",
+"file": "7f8068479f.mp3",
+"text": "藏起来"
+},
+"虫子": {
+"asr": "whisper",
+"file": "c67ec6c6b4.mp3",
+"text": "虫子"
+},
+"虫洞": {
+"asr": "whisper",
+"file": "06b8fe23ff.mp3",
+"text": "虫洞"
+},
+"虽然": {
+"asr": "whisper",
+"file": "4dff4d4b3d.mp3",
+"text": "虽然"
+},
+"蚕豆": {
+"asr": "whisper",
+"file": "deb3783d89.mp3",
+"text": "残痘"
+},
+"蛋糕": {
+"asr": "whisper",
+"file": "aa44251527.mp3",
+"text": "蛋糕"
+},
+"蛋黄": {
+"asr": "qwen3",
+"file": "e219102eb2.mp3",
+"text": "蛋黄",
+"whisper": "半黄"
+},
+"蜂蜜": {
+"asr": "whisper",
+"file": "2843e4237b.mp3",
+"text": "蜂蜜"
+},
+"蜘蛛": {
+"asr": "whisper",
+"file": "924de05d80.mp3",
+"text": "蜘蛛"
+},
+"螃蟹": {
+"asr": "whisper",
+"file": "23d6150e31.mp3",
+"text": "螃蟹"
+},
+"行走": {
+"asr": "whisper",
+"file": "4d0e5156da.mp3",
+"text": "行走"
+},
+"衬衫": {
+"asr": "whisper",
+"file": "7e537947e0.mp3",
+"text": "衬衫"
+},
+"见面": {
+"asr": "whisper",
+"file": "6843d065dc.mp3",
+"text": "见面"
+},
+"视力": {
+"asr": "whisper",
+"file": "c360c7e735.mp3",
+"text": "视力"
+},
+"触摸": {
+"asr": "whisper",
+"file": "21872f1fb6.mp3",
+"text": "触摸"
+},
+"警察": {
+"asr": "whisper",
+"file": "56e004fb18.mp3",
+"text": "警察"
+},
+"认真": {
+"asr": "whisper",
+"file": "5326add398.mp3",
+"text": "认真"
+},
+"认识": {
+"asr": "whisper",
+"file": "b11a5ca95f.mp3",
+"text": "认识"
+},
+"让开": {
+"asr": "whisper",
+"file": "3dac897d3a.mp3",
+"text": "让开"
+},
+"讲故事": {
+"asr": "whisper",
+"file": "14a16bd1fe.mp3",
+"text": "讲故事"
+},
+"讲话": {
+"asr": "whisper",
+"file": "2661121498.mp3",
+"text": "讲话"
+},
+"试一试": {
+"asr": "whisper",
+"file": "2cd12b2692.mp3",
+"text": "试一试"
+},
+"诗歌": {
+"asr": "whisper",
+"file": "3d618bc62a.mp3",
+"text": "师哥"
+},
+"诚实": {
+"asr": "whisper",
+"file": "dc604e1871.mp3",
+"text": "诚实"
+},
+"说明": {
+"asr": "whisper",
+"file": "1a1631638f.mp3",
+"text": "说明"
+},
+"请坐": {
+"asr": "whisper",
+"file": "8d27727c1f.mp3",
+"text": "请坐"
+},
+"请问": {
+"asr": "whisper",
+"file": "5060bd341d.mp3",
+"text": "请问"
+},
+"课桌": {
+"asr": "whisper",
+"file": "626f31441d.mp3",
+"text": "客桌"
+},
+"谈话": {
+"asr": "whisper",
+"file": "92970fe94f.mp3",
+"text": "谈话"
+},
+"财宝": {
+"asr": "whisper",
+"file": "b3959b4dae.mp3",
+"text": "财宝"
+},
+"赏月": {
+"asr": "whisper",
+"file": "d23bfacd39.mp3",
+"text": "赏月"
+},
+"赛跑": {
+"asr": "whisper",
+"file": "c6d2d1dc3d.mp3",
+"text": "赛跑"
+},
+"赢了": {
+"asr": "whisper",
+"file": "c44c55c4b0.mp3",
+"text": "赢了"
+},
+"走丢": {
+"asr": "whisper",
+"file": "d41c374ace.mp3",
+"text": "走丢"
+},
+"走廊": {
+"asr": "whisper",
+"file": "4a5d46d1bb.mp3",
+"text": "走廊"
+},
+"赶快": {
+"asr": "whisper",
+"file": "f58de27ea2.mp3",
+"text": "赶快"
+},
+"起来": {
+"asr": "whisper",
+"file": "c077463f4c.mp3",
+"text": "起来"
+},
+"超市": {
+"asr": "whisper",
+"file": "52988f8bca.mp3",
+"text": "超市"
+},
+"足球": {
+"asr": "whisper",
+"file": "de6d483399.mp3",
+"text": "足球"
+},
+"跑步": {
+"asr": "whisper",
+"file": "a054c9f3de.mp3",
+"text": "跑步"
+},
+"跑道": {
+"asr": "whisper",
+"file": "d63bd40a06.mp3",
+"text": "跑道"
+},
+"跟着": {
+"asr": "whisper",
+"file": "82b7bc1417.mp3",
+"text": "跟着"
+},
+"跟随": {
+"asr": "whisper",
+"file": "35e5a05979.mp3",
+"text": "跟随"
+},
+"跳绳": {
+"asr": "whisper",
+"file": "3751ece8dc.mp3",
+"text": "跳绳"
+},
+"踩水": {
+"asr": "whisper",
+"file": "440db2b2ad.mp3",
+"text": "踩水"
+},
+"身上": {
+"asr": "whisper",
+"file": "8a0018c941.mp3",
+"text": "身上"
+},
+"身体": {
+"asr": "whisper",
+"file": "415ac8cd19.mp3",
+"text": "身体"
+},
+"身边": {
+"asr": "whisper",
+"file": "12668be343.mp3",
+"text": "身边"
+},
+"身高": {
+"asr": "whisper",
+"file": "14c5cbd030.mp3",
+"text": "身高"
+},
+"躺下": {
+"asr": "whisper",
+"file": "81b2ca401a.mp3",
+"text": "躺下"
+},
+"车棚": {
+"asr": "whisper",
+"file": "9372b07b2b.mp3",
+"text": "车棚"
+},
+"转身": {
+"asr": "whisper",
+"file": "7481e7c1ba.mp3",
+"text": "转身"
+},
+"输了": {
+"asr": "qwen3",
+"file": "4883e40d04.mp3",
+"text": "输了",
+"whisper": "學校"
+},
+"辛苦": {
+"asr": "whisper",
+"file": "35c27f7711.mp3",
+"text": "辛苦"
+},
+"迎接": {
+"asr": "whisper",
+"file": "80f5e0cb55.mp3",
+"text": "迎接"
+},
+"迎来": {
+"asr": "whisper",
+"file": "d9fb73f93c.mp3",
+"text": "迎来"
+},
+"近处": {
+"asr": "whisper",
+"file": "33bfab9675.mp3",
+"text": "近处"
+},
+"这里": {
+"asr": "whisper",
+"file": "cb228c33d3.mp3",
+"text": "这里"
+},
+"进门": {
+"asr": "whisper",
+"file": "de06f1297c.mp3",
+"text": "进门"
+},
+"连着": {
+"asr": "whisper",
+"file": "281114d85f.mp3",
+"text": "连着"
+},
+"连衣裙": {
+"asr": "whisper",
+"file": "adb049b3f5.mp3",
+"text": "连衣裙"
+},
+"迟到": {
+"asr": "qwen3",
+"file": "efaf88eaa2.mp3",
+"text": "迟到",
+"whisper": "渠道"
+},
+"追赶": {
+"asr": "whisper",
+"file": "d0f876b93c.mp3",
+"text": "追赶"
+},
+"速度": {
+"asr": "whisper",
+"file": "72ba9658e6.mp3",
+"text": "速度"
+},
+"邻居": {
+"asr": "whisper",
+"file": "a0acdb1d47.mp3",
+"text": "邻居"
+},
+"酸梅": {
+"asr": "whisper",
+"file": "4104a77987.mp3",
+"text": "酸梅"
+},
+"醋瓶": {
+"asr": "whisper",
+"file": "db1fd6c412.mp3",
+"text": "醋瓶"
+},
+"醒来": {
+"asr": "whisper",
+"file": "e5505afd1f.mp3",
+"text": "醒来"
+},
+"采花": {
+"asr": "whisper",
+"file": "ff5d964da9.mp3",
+"text": "彩花"
+},
+"里面": {
+"asr": "whisper",
+"file": "3db69166b5.mp3",
+"text": "里面"
+},
+"野猪": {
+"asr": "whisper",
+"file": "5d4105d451.mp3",
+"text": "野猪"
+},
+"金子": {
+"asr": "whisper",
+"file": "b446ec8401.mp3",
+"text": "金子"
+},
+"金色": {
+"asr": "whisper",
+"file": "a35f69fb6e.mp3",
+"text": "金色"
+},
+"针线": {
+"asr": "whisper",
+"file": "d10440ffda.mp3",
+"text": "针线"
+},
+"钉子": {
+"asr": "whisper",
+"file": "5cd18e4149.mp3",
+"text": "钉子"
+},
+"钟表": {
+"asr": "whisper",
+"file": "91767d9d9a.mp3",
+"text": "钟表"
+},
+"钢琴": {
+"asr": "whisper",
+"file": "6cb5a193a9.mp3",
+"text": "钢琴"
+},
+"钢笔": {
+"asr": "whisper",
+"file": "76697aac81.mp3",
+"text": "钢笔"
+},
+"钻洞": {
+"asr": "qwen3",
+"file": "87b18bfd93.mp3",
+"text": "钻洞",
+"whisper": "专动"
+},
+"钻石": {
+"asr": "qwen3",
+"file": "b8d4de1a80.mp3",
+"text": "钻石",
+"whisper": "鑽石"
+},
+"铃铛": {
+"asr": "whisper",
+"file": "61ce0fd8a7.mp3",
+"text": "铃铛"
+},
+"铅笔": {
+"asr": "whisper",
+"file": "a86b417626.mp3",
+"text": "铅笔"
+},
+"银河": {
+"asr": "whisper",
+"file": "bbbe7aaa3e.mp3",
+"text": "银河"
+},
+"银色": {
+"asr": "whisper",
+"file": "82202ee870.mp3",
+"text": "银色"
+},
+"锁门": {
+"asr": "whisper",
+"file": "6a957d6354.mp3",
+"text": "锁门"
+},
+"锄头": {
+"asr": "whisper",
+"file": "802aea2497.mp3",
+"text": "锄头"
+},
+"错了": {
+"asr": "whisper",
+"file": "e0483ed48d.mp3",
+"text": "错了"
+},
+"错题": {
+"asr": "whisper",
+"file": "b6a9c48a6e.mp3",
+"text": "错题"
+},
+"锤子": {
+"asr": "whisper",
+"file": "6a3c319a1d.mp3",
+"text": "锤子"
+},
+"镜子": {
+"asr": "whisper",
+"file": "43b05d20e1.mp3",
+"text": "镜子"
+},
+"长城": {
+"asr": "whisper",
+"file": "ed34fef095.mp3",
+"text": "长城"
+},
+"长大": {
+"asr": "whisper",
+"file": "4949c78ae0.mp3",
+"text": "长大"
+},
+"长短": {
+"asr": "whisper",
+"file": "1a9bdc4f9c.mp3",
+"text": "长短"
+},
+"长颈鹿": {
+"asr": "whisper",
+"file": "62657894e0.mp3",
+"text": "长颈鹿"
+},
+"门口": {
+"asr": "whisper",
+"file": "41a1aef467.mp3",
+"text": "门口"
+},
+"门票": {
+"asr": "whisper",
+"file": "9293ba11c9.mp3",
+"text": "门票"
+},
+"门铃": {
+"asr": "whisper",
+"file": "25c76fb6ff.mp3",
+"text": "门铃"
+},
+"闪电": {
+"asr": "whisper",
+"file": "5c61619818.mp3",
+"text": "闪电"
+},
+"问好": {
+"asr": "whisper",
+"file": "6c672bd855.mp3",
+"text": "问好"
+},
+"问题": {
+"asr": "whisper",
+"file": "3ba06babf6.mp3",
+"text": "问题"
+},
+"闻一闻": {
+"asr": "qwen3",
+"file": "703913d28a.mp3",
+"text": "闻一闻",
+"whisper": "文艺文"
+},
+"闻到": {
+"asr": "whisper",
+"file": "f505ad332e.mp3",
+"text": "闻到"
+},
+"阳光": {
+"asr": "whisper",
+"file": "3773a1faab.mp3",
+"text": "阳光"
+},
+"阴凉": {
+"asr": "whisper",
+"file": "2d018b687d.mp3",
+"text": "阴凉"
+},
+"阴天": {
+"asr": "whisper",
+"file": "ed6c1da726.mp3",
+"text": "阴天"
+},
+"阵雨": {
+"asr": "whisper",
+"file": "f74eef2820.mp3",
+"text": "镇雨"
+},
+"阻止": {
+"asr": "whisper",
+"file": "ba007afec6.mp3",
+"text": "阻止"
+},
+"除了": {
+"asr": "whisper",
+"file": "4158244aa3.mp3",
+"text": "除了"
+},
+"随便": {
+"asr": "whisper",
+"file": "1824792650.mp3",
+"text": "随便"
+},
+"雨伞": {
+"asr": "whisper",
+"file": "67185cb859.mp3",
+"text": "雨伞"
+},
+"零下": {
+"asr": "whisper",
+"file": "5b0bd8c819.mp3",
+"text": "灵下"
+},
+"零钱": {
+"asr": "whisper",
+"file": "0c5c11eb03.mp3",
+"text": "零钱"
+},
+"露珠": {
+"asr": "whisper",
+"file": "6aec15bd62.mp3",
+"text": "露珠"
+},
+"青草": {
+"asr": "whisper",
+"file": "e9b7812513.mp3",
+"text": "青草"
+},
+"青菜": {
+"asr": "whisper",
+"file": "636d265436.mp3",
+"text": "青菜"
+},
+"青蛙": {
+"asr": "whisper",
+"file": "9b3a5fdf6a.mp3",
+"text": "青蛙"
+},
+"静静": {
+"asr": "whisper",
+"file": "fc4a1ac60a.mp3",
+"text": "静静"
+},
+"面条": {
+"asr": "whisper",
+"file": "869ed4f64c.mp3",
+"text": "面条"
+},
+"音量": {
+"asr": "whisper",
+"file": "7a7004d37d.mp3",
+"text": "音量"
+},
+"顺利": {
+"asr": "whisper",
+"file": "42b801704f.mp3",
+"text": "顺利"
+},
+"领带": {
+"asr": "whisper",
+"file": "48140925b0.mp3",
+"text": "领带"
+},
+"颜色": {
+"asr": "whisper",
+"file": "1f90fc6c09.mp3",
+"text": "颜色"
+},
+"风扇": {
+"asr": "whisper",
+"file": "adeb1f7668.mp3",
+"text": "风扇"
+},
+"风车": {
+"asr": "whisper",
+"file": "c72c9d3672.mp3",
+"text": "风车"
+},
+"餐厅": {
+"asr": "whisper",
+"file": "23a25188eb.mp3",
+"text": "餐厅"
+},
+"餐桌": {
+"asr": "whisper",
+"file": "bde1cf7c4b.mp3",
+"text": "餐桌"
+},
+"饮料": {
+"asr": "whisper",
+"file": "f9f5691436.mp3",
+"text": "饮料"
+},
+"饺子": {
+"asr": "whisper",
+"file": "9babd8ab84.mp3",
+"text": "饺子"
+},
+"饼干": {
+"asr": "whisper",
+"file": "d3f834f2ab.mp3",
+"text": "饼干"
+},
+"首先": {
+"asr": "whisper",
+"file": "c94eb82a61.mp3",
+"text": "首先"
+},
+"首都": {
+"asr": "whisper",
+"file": "d93f030ed9.mp3",
+"text": "首都"
+},
+"香皂": {
+"asr": "whisper",
+"file": "b16582fc89.mp3",
+"text": "香造"
+},
+"香蕉": {
+"asr": "whisper",
+"file": "454961e219.mp3",
+"text": "香蕉"
+},
+"高山": {
+"asr": "whisper",
+"file": "f2039bcb71.mp3",
+"text": "高山"
+},
+"鸭梨": {
+"asr": "qwen3",
+"file": "d2c9d7c216.mp3",
+"text": "鸭梨",
+"whisper": "压力"
+},
+"鸭蛋": {
+"asr": "whisper",
+"file": "93452b4bd0.mp3",
+"text": "鸭蛋"
+},
+"麻雀": {
+"asr": "whisper",
+"file": "43b0db4f8f.mp3",
+"text": "麻雀"
+},
+"黄色": {
+"asr": "whisper",
+"file": "76c4ec2ad5.mp3",
+"text": "黄色"
+},
+"黑暗": {
+"asr": "whisper",
+"file": "6091639307.mp3",
+"text": "黑暗"
+},
+"黑板": {
+"asr": "whisper",
+"file": "c81d987eb2.mp3",
+"text": "黑板"
+},
+"鼠标": {
+"asr": "whisper",
+"file": "024c82b9b9.mp3",
+"text": "鼠标"
+},
+"齿轮": {
+"asr": "whisper",
+"file": "d7ae62b2f4.mp3",
+"text": "齿轮"
+}
+}

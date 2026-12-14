@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>拼音小练习</title>
+<link rel="stylesheet" href="pinyin.css">
+</head>
+<body>
+<main id="app">
+ <section id="home" class="screen">
+  <h1>拼音小练习</h1>
+  <p id="home-line" class="lead"></p>
+  <button id="start-book" class="big go book">《拼音王国》：一课一课读</button>
+  <p id="line-book" class="small"></p>
+  <button id="start" class="big go">点一点：选对的拼音</button>
+  <p id="line-click" class="small"></p>
+  <button id="start-read" class="big go read">读一读：大声读，家长判</button>
+  <p id="line-read" class="small"></p>
+  <details id="parent">
+   <summary>家长看：哪里还不稳</summary>
+   <table id="mastery"><caption>点一点</caption><thead><tr><th>练什么</th><th>做过</th><th>答错次数</th><th>已经稳的</th></tr></thead><tbody></tbody></table>
+   <table id="mastery-read"><caption>读一读</caption><thead><tr><th>练什么</th><th>读过</th><th>读错次数</th><th>已经稳的</th></tr></thead><tbody></tbody></table>
+   <p id="history" class="small"></p>
+   <button id="reset" class="small-btn">清空练习记录</button>
+  </details>
+ </section>
+ <section id="book" class="screen" hidden>
+  <h1>《拼音王国》</h1>
+  <p class="lead">选一课。孩子手点着读，家长听完按「读对了」或「不对」。</p>
+  <button id="book-review" class="big go book" hidden></button>
+  <div id="lessons" class="lessons"></div>
+  <button id="book-back" class="big plain">回到开头</button>
+ </section>
+ <section id="quiz" class="screen" hidden>
+  <div class="bar"><div id="bar-fill"></div></div>
+  <p id="count" class="small"></p>
+  <div id="pic" class="pic"></div>
+  <div id="word" class="word"></div>
+  <button id="say" class="say" hidden>🔊 听一听</button>
+  <p id="prompt" class="prompt"></p>
+  <p id="judge-note" class="small" hidden>家长听完再按（键盘 1 = 读对了，2 = 不对）</p>
+  <div id="options" class="options"></div>
+  <div id="feedback" class="feedback" hidden>
+   <p id="verdict" class="verdict"></p>
+   <p id="hint" class="hint"></p>
+   <button id="next" class="big go">下一题</button>
+  </div>
+  <button id="quit" class="small-btn quit">先不练了</button>
+ </section>
+ <section id="done" class="screen" hidden>
+  <h1 id="done-title"></h1>
+  <p id="stars" class="stars"></p>
+  <ul id="by-skill" class="plain-list"></ul>
+  <div id="wrong-box" hidden><h2>这几个下次先练</h2><ul id="wrong-list" class="plain-list wrong-list"></ul></div>
+  <button id="again" class="big go">再练一组</button>
+  <button id="back" class="big plain">回到开头</button>
+ </section>
+</main>
+<script src="pinyin-core.js"></script>
+<script src="pinyin-bank.js"></script>
+<script src="pinyin-seed.js"></script>
+<script src="pinyin-book.js"></script>
+<script src="pinyin-audio.js"></script>
+<script src="pinyin.js"></script>
+</body>
+</html>
